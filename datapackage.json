@@ -1,7 +1,7 @@
 {
   "name": "corporate-tax-rates",
   "title": "Corporate Tax Rates by Country",
-  "description": "Headline corporate income tax rates in about 145 countries and territories every year since 2000, from OECD Corporate Tax Statistics. The average fell from 30% in 2000 to 21%; 11 places, mostly island financial centres, charge nothing.",
+  "description": "Headline corporate income tax rates in 146 countries and territories every year since 2000, from OECD Corporate Tax Statistics. The average fell from 29% in 2000 to 21%; 11 places, mostly island financial centres, have a 0% standard rate.",
   "status": "monitored",
   "version": "2026.12.0",
   "keywords": [
@@ -20,7 +20,7 @@
     {
       "name": "CC-BY-4.0",
       "title": "Creative Commons Attribution 4.0: our licence choice for this package, not an OECD designation. OECD's Terms & Conditions (section 3, Data) allow any use, including commercial, with credit to the OECD; credit OECD Corporate Tax Statistics.",
-      "path": "https://www.oecd.org/en/about/terms-conditions.html"
+      "path": "https://creativecommons.org/licenses/by/4.0/"
     }
   ],
   "sources": [
@@ -31,6 +31,10 @@
     {
       "title": "OECD, Corporate Tax Statistics database",
       "path": "https://www.oecd.org/en/data/datasets/corporate-tax-statistics-database.html"
+    },
+    {
+      "title": "OECD Terms & Conditions (source terms: any use with credit to the OECD)",
+      "path": "https://www.oecd.org/en/about/terms-conditions.html"
     }
   ],
   "upkeep": {
@@ -57,7 +61,7 @@
     {
       "name": "summary",
       "path": "data/summary.csv",
-      "title": "Average corporate tax rate by year (consistent panel of 134 jurisdictions)",
+      "title": "Average corporate tax rate by year (fixed panel of 137 jurisdictions)",
       "mediatype": "text/csv",
       "encoding": "utf-8",
       "schema": {
@@ -73,7 +77,7 @@
           {
             "name": "jurisdictions",
             "type": "integer",
-            "description": "Jurisdictions averaged: the same 134 every year (see the README)."
+            "description": "Jurisdictions averaged: the same 137 every year, those with a rate in every year from 2000 to 2025."
           },
           {
             "name": "mean_rate_pct",
@@ -128,7 +132,7 @@
           {
             "name": "combined_rate_pct",
             "type": "number",
-            "description": "Combined statutory corporate income tax rate: central and sub-central government, standard rate, percent (OECD measure CIT_C). Some early-year zeros mean the rate was not collected; see the README."
+            "description": "Combined statutory corporate income tax rate: central and sub-central government, standard rate, percent (OECD measure CIT_C). Blank where OECD's 0% for early years is treated as missing (see the README) or where OECD gives only a central rate."
           },
           {
             "name": "central_government_rate_pct",
@@ -142,8 +146,8 @@
   "views": [
     {
       "name": "average-rate",
-      "title": "The average corporate tax rate fell from 30% in 2000 to 21%",
-      "description": "Simple average of headline corporate income tax rates (central and local combined) across the same 134 countries and territories each year, percent. Most of the fall came before 2010.",
+      "title": "The average corporate tax rate fell from 29% in 2000 to 21%",
+      "description": "Simple average of headline corporate income tax rates (central and local combined) across the same 137 countries and territories each year, percent. Most of the fall came before 2010.",
       "resourceName": "summary",
       "specType": "plot",
       "spec": {
@@ -173,8 +177,8 @@
             "staticData": [
               {
                 "year": 2000,
-                "v": 29.5,
-                "label": "2000: 29.5%"
+                "v": 28.9,
+                "label": "2000: 28.9%"
               }
             ],
             "x": "year",
@@ -188,8 +192,8 @@
             "staticData": [
               {
                 "year": 2025,
-                "v": 21.3,
-                "label": "2025: 21.3%"
+                "v": 21.0,
+                "label": "2025: 21.0%"
               }
             ],
             "x": "year",

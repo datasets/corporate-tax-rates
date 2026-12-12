@@ -29,6 +29,19 @@ for r in csv.DictReader(io.StringIO(p.stdout)):
     elif r["MEASURE"] == "CIT" and r["SECTOR"] == "S1311":
         rates[key]["central"] = float(r["OBS_VALUE"])
 
+# OECD's file records 0% in early years for some jurisdictions that did tax company profits then (IMF
+# country reports give, for example, 38% for Benin in 2004 and 37-40% for Togo in 2007). These zero
+# spells are treated as missing. Zeros that are real stay: Andorra had no corporate tax until 2012, the
+# Maldives until 2011, the UAE until 2023, and Moldova taxed retained profits at 0% in 2008-2011.
+SUSPECT_ZEROS = {"BEN": (2000, 2010), "TGO": (2000, 2014), "KNA": (2000, 2009), "COK": (2000, 2018),
+                 "HTI": (2003, 2010), "MRT": (2000, 2003), "ATG": (2002, 2006), "MDA": (2007, 2007)}
+for (y, c), v in rates.items():
+    lo, hi = SUSPECT_ZEROS.get(c, (0, -1))
+    if lo <= y <= hi:
+        for k in ("combined", "central"):
+            if v.get(k) == 0:
+                del v[k]
+
 missing = sorted({c for _, c in rates} - set(names))
 if missing:
     raise SystemExit(f"add names for {missing} to archive/jurisdiction-names.csv")
@@ -38,26 +51,22 @@ with open("data/rates.csv", "w", encoding="utf-8", newline="") as f:
     w.writerow(["year", "iso3", "jurisdiction", "combined_rate_pct", "central_government_rate_pct"])
     for (y, c) in sorted(rates, key=lambda k: (k[0], names[k[1]])):
         v = rates[(y, c)]
-        if "combined" in v:
-            w.writerow([y, c, names[c], fmt(v["combined"]), fmt(v.get("central"))])
+        if "combined" in v or "central" in v:
+            w.writerow([y, c, names[c], fmt(v.get("combined")), fmt(v.get("central"))])
 
-# The OECD file records 0% for some jurisdictions in early years and a positive rate later. For some
-# that is real (Andorra had no corporate tax until 2012); for others (Benin, Togo) it means the rate
-# was not collected. Averages therefore use a consistent panel: jurisdictions with a rate in every year
-# from 2000 that never move from 0% to a positive rate. Years where a panel member is missing are left out.
+# Averages use a fixed panel: jurisdictions with a combined rate in every year from 2000 to 2025.
+# Later years are added only while every panel member has a rate.
 series = defaultdict(dict)
 for (y, c), v in rates.items():
     if "combined" in v:
         series[c][y] = v["combined"]
-years = sorted({y for y, _ in rates})
-switchers = {c for c, v in series.items() if any(v[y] == 0 and any(v[z] > 0 for z in v if z > y) for y in v)}
-panel = [c for c, v in series.items() if c not in switchers and 2000 in v]
+panel = [c for c, v in series.items() if all(y in v for y in range(2000, 2026))]
 with open("data/summary.csv", "w", encoding="utf-8", newline="") as f:
     w = csv.writer(f, lineterminator="\n")
     w.writerow(["year", "jurisdictions", "mean_rate_pct", "median_rate_pct", "zero_rate_jurisdictions", "below_15_pct_jurisdictions"])
-    for y in years:
+    for y in sorted({y for y, _ in rates}):
         if any(y not in series[c] for c in panel):
             continue
         v = [series[c][y] for c in panel]
         w.writerow([y, len(v), f"{statistics.mean(v):.1f}", f"{statistics.median(v):.1f}", sum(x == 0 for x in v), sum(x < 15 for x in v)])
-print(sum("combined" in v for v in rates.values()), "jurisdiction-years; panel", len(panel), "; left out of averages:", sorted(names[c] for c in switchers))
+print(sum("combined" in v for v in rates.values()), "jurisdiction-years with a combined rate; panel", len(panel))

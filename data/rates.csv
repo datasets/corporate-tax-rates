@@ -15,7 +15,6 @@ year,iso3,jurisdiction,combined_rate_pct,central_government_rate_pct
 2000,BRB,Barbados,40,40
 2000,BEL,Belgium,40.17,39
 2000,BLZ,Belize,25,25
-2000,BEN,Benin,0,0
 2000,BMU,Bermuda,0,0
 2000,BIH,Bosnia and Herzegovina,30,30
 2000,BWA,Botswana,25,25
@@ -32,7 +31,6 @@ year,iso3,jurisdiction,combined_rate_pct,central_government_rate_pct
 2000,CHN,China,33,33
 2000,COL,Colombia,35,35
 2000,COG,Congo,45,45
-2000,COK,Cook Islands,0,0
 2000,CRI,Costa Rica,30,30
 2000,HRV,Croatia,35,35
 2000,CUW,Curaçao,30,30
@@ -85,7 +83,6 @@ year,iso3,jurisdiction,combined_rate_pct,central_government_rate_pct
 2000,MYS,Malaysia,28,28
 2000,MDV,Maldives,0,0
 2000,MLT,Malta,35,35
-2000,MRT,Mauritania,0,0
 2000,MUS,Mauritius,25,25
 2000,MEX,Mexico,35,35
 2000,MCO,Monaco,33.33,33.33
@@ -110,7 +107,6 @@ year,iso3,jurisdiction,combined_rate_pct,central_government_rate_pct
 2000,PRT,Portugal,35.2,32
 2000,QAT,Qatar,10,10
 2000,ROU,Romania,25,25
-2000,KNA,Saint Kitts and Nevis,0,0
 2000,LCA,Saint Lucia,30,30
 2000,VCT,Saint Vincent and Grenadines,40,40
 2000,WSM,Samoa,29,29
@@ -130,7 +126,6 @@ year,iso3,jurisdiction,combined_rate_pct,central_government_rate_pct
 2000,SWE,Sweden,28,28
 2000,CHE,Switzerland,24.93,8.5
 2000,THA,Thailand,30,30
-2000,TGO,Togo,0,0
 2000,TTO,Trinidad and Tobago,35,35
 2000,TUN,Tunisia,33,33
 2000,TCA,Turks and Caicos Islands,0,0
@@ -159,7 +154,6 @@ year,iso3,jurisdiction,combined_rate_pct,central_government_rate_pct
 2001,BRB,Barbados,40,40
 2001,BEL,Belgium,40.17,39
 2001,BLZ,Belize,25,25
-2001,BEN,Benin,0,0
 2001,BMU,Bermuda,0,0
 2001,BIH,Bosnia and Herzegovina,30,30
 2001,BWA,Botswana,25,25
@@ -176,7 +170,6 @@ year,iso3,jurisdiction,combined_rate_pct,central_government_rate_pct
 2001,CHN,China,33,33
 2001,COL,Colombia,35,35
 2001,COG,Congo,45,45
-2001,COK,Cook Islands,0,0
 2001,CRI,Costa Rica,30,30
 2001,HRV,Croatia,20,20
 2001,CUW,Curaçao,30,30
@@ -229,7 +222,6 @@ year,iso3,jurisdiction,combined_rate_pct,central_government_rate_pct
 2001,MYS,Malaysia,28,28
 2001,MDV,Maldives,0,0
 2001,MLT,Malta,35,35
-2001,MRT,Mauritania,0,0
 2001,MUS,Mauritius,25,25
 2001,MEX,Mexico,35,35
 2001,MCO,Monaco,33.33,33.33
@@ -254,7 +246,6 @@ year,iso3,jurisdiction,combined_rate_pct,central_government_rate_pct
 2001,PRT,Portugal,35.2,32
 2001,QAT,Qatar,10,10
 2001,ROU,Romania,25,25
-2001,KNA,Saint Kitts and Nevis,0,0
 2001,LCA,Saint Lucia,30,30
 2001,VCT,Saint Vincent and Grenadines,40,40
 2001,WSM,Samoa,29,29
@@ -274,7 +265,6 @@ year,iso3,jurisdiction,combined_rate_pct,central_government_rate_pct
 2001,SWE,Sweden,28,28
 2001,CHE,Switzerland,24.7,8.5
 2001,THA,Thailand,30,30
-2001,TGO,Togo,0,0
 2001,TTO,Trinidad and Tobago,35,35
 2001,TUN,Tunisia,33,33
 2001,TCA,Turks and Caicos Islands,0,0
@@ -291,7 +281,6 @@ year,iso3,jurisdiction,combined_rate_pct,central_government_rate_pct
 2002,AND,Andorra,0,0
 2002,AGO,Angola,35,35
 2002,AIA,Anguilla,0,0
-2002,ATG,Antigua and Barbuda,0,0
 2002,ARG,Argentina,35,35
 2002,ARM,Armenia,20,20
 2002,ABW,Aruba,49.45,49.45
@@ -303,7 +292,6 @@ year,iso3,jurisdiction,combined_rate_pct,central_government_rate_pct
 2002,BRB,Barbados,37.5,37.5
 2002,BEL,Belgium,40.17,39
 2002,BLZ,Belize,25,25
-2002,BEN,Benin,0,0
 2002,BMU,Bermuda,0,0
 2002,BIH,Bosnia and Herzegovina,30,30
 2002,BWA,Botswana,25,25
@@ -320,7 +308,6 @@ year,iso3,jurisdiction,combined_rate_pct,central_government_rate_pct
 2002,CHN,China,33,33
 2002,COL,Colombia,35,35
 2002,COG,Congo,40,40
-2002,COK,Cook Islands,0,0
 2002,CRI,Costa Rica,30,30
 2002,HRV,Croatia,20,20
 2002,CUW,Curaçao,30,30
@@ -373,7 +360,6 @@ year,iso3,jurisdiction,combined_rate_pct,central_government_rate_pct
 2002,MYS,Malaysia,28,28
 2002,MDV,Maldives,0,0
 2002,MLT,Malta,35,35
-2002,MRT,Mauritania,0,0
 2002,MUS,Mauritius,25,25
 2002,MEX,Mexico,35,35
 2002,MCO,Monaco,33.33,33.33
@@ -398,7 +384,6 @@ year,iso3,jurisdiction,combined_rate_pct,central_government_rate_pct
 2002,PRT,Portugal,33,30
 2002,QAT,Qatar,10,10
 2002,ROU,Romania,25,25
-2002,KNA,Saint Kitts and Nevis,0,0
 2002,LCA,Saint Lucia,30,30
 2002,VCT,Saint Vincent and Grenadines,40,40
 2002,WSM,Samoa,29,29
@@ -418,7 +403,6 @@ year,iso3,jurisdiction,combined_rate_pct,central_government_rate_pct
 2002,SWE,Sweden,28,28
 2002,CHE,Switzerland,24.42,8.5
 2002,THA,Thailand,30,30
-2002,TGO,Togo,0,0
 2002,TTO,Trinidad and Tobago,35,35
 2002,TUN,Tunisia,33,33
 2002,TCA,Turks and Caicos Islands,0,0
@@ -435,7 +419,6 @@ year,iso3,jurisdiction,combined_rate_pct,central_government_rate_pct
 2003,AND,Andorra,0,0
 2003,AGO,Angola,35,35
 2003,AIA,Anguilla,0,0
-2003,ATG,Antigua and Barbuda,0,0
 2003,ARG,Argentina,35,35
 2003,ARM,Armenia,20,20
 2003,ABW,Aruba,35,35
@@ -447,7 +430,6 @@ year,iso3,jurisdiction,combined_rate_pct,central_government_rate_pct
 2003,BRB,Barbados,36,36
 2003,BEL,Belgium,33.99,33
 2003,BLZ,Belize,25,25
-2003,BEN,Benin,0,0
 2003,BMU,Bermuda,0,0
 2003,BIH,Bosnia and Herzegovina,30,30
 2003,BWA,Botswana,25,25
@@ -464,7 +446,6 @@ year,iso3,jurisdiction,combined_rate_pct,central_government_rate_pct
 2003,CHN,China,33,33
 2003,COL,Colombia,36.75,36.75
 2003,COG,Congo,40,40
-2003,COK,Cook Islands,0,0
 2003,CRI,Costa Rica,30,30
 2003,HRV,Croatia,20,20
 2003,CUW,Curaçao,30,30
@@ -490,7 +471,6 @@ year,iso3,jurisdiction,combined_rate_pct,central_government_rate_pct
 2003,GRD,Grenada,30,30
 2003,GTM,Guatemala,31,31
 2003,GGY,Guernsey,20,20
-2003,HTI,Haiti,0,0
 2003,HND,Honduras,30,30
 2003,HKG,Hong Kong,17.5,17.5
 2003,HUN,Hungary,18,18
@@ -517,7 +497,6 @@ year,iso3,jurisdiction,combined_rate_pct,central_government_rate_pct
 2003,MYS,Malaysia,28,28
 2003,MDV,Maldives,0,0
 2003,MLT,Malta,35,35
-2003,MRT,Mauritania,0,0
 2003,MUS,Mauritius,25,25
 2003,MEX,Mexico,34,34
 2003,MDA,Moldova,20,20
@@ -543,7 +522,6 @@ year,iso3,jurisdiction,combined_rate_pct,central_government_rate_pct
 2003,PRT,Portugal,33,30
 2003,QAT,Qatar,10,10
 2003,ROU,Romania,25,25
-2003,KNA,Saint Kitts and Nevis,0,0
 2003,LCA,Saint Lucia,30,30
 2003,VCT,Saint Vincent and Grenadines,40,40
 2003,WSM,Samoa,29,29
@@ -563,7 +541,6 @@ year,iso3,jurisdiction,combined_rate_pct,central_government_rate_pct
 2003,SWE,Sweden,28,28
 2003,CHE,Switzerland,24.1,8.5
 2003,THA,Thailand,30,30
-2003,TGO,Togo,0,0
 2003,TTO,Trinidad and Tobago,35,35
 2003,TUN,Tunisia,33,33
 2003,TCA,Turks and Caicos Islands,0,0
@@ -580,7 +557,6 @@ year,iso3,jurisdiction,combined_rate_pct,central_government_rate_pct
 2004,AND,Andorra,0,0
 2004,AGO,Angola,35,35
 2004,AIA,Anguilla,0,0
-2004,ATG,Antigua and Barbuda,0,0
 2004,ARG,Argentina,35,35
 2004,ARM,Armenia,20,20
 2004,ABW,Aruba,35,35
@@ -592,7 +568,6 @@ year,iso3,jurisdiction,combined_rate_pct,central_government_rate_pct
 2004,BRB,Barbados,33,33
 2004,BEL,Belgium,33.99,33
 2004,BLZ,Belize,25,25
-2004,BEN,Benin,0,0
 2004,BMU,Bermuda,0,0
 2004,BIH,Bosnia and Herzegovina,30,30
 2004,BWA,Botswana,25,25
@@ -609,7 +584,6 @@ year,iso3,jurisdiction,combined_rate_pct,central_government_rate_pct
 2004,CHN,China,33,33
 2004,COL,Colombia,38.5,38.5
 2004,COG,Congo,38,38
-2004,COK,Cook Islands,0,0
 2004,CRI,Costa Rica,30,30
 2004,HRV,Croatia,20,20
 2004,CUW,Curaçao,30,30
@@ -635,7 +609,6 @@ year,iso3,jurisdiction,combined_rate_pct,central_government_rate_pct
 2004,GRD,Grenada,30,30
 2004,GTM,Guatemala,31,31
 2004,GGY,Guernsey,20,20
-2004,HTI,Haiti,0,0
 2004,HND,Honduras,30,30
 2004,HKG,Hong Kong,17.5,17.5
 2004,HUN,Hungary,16,16
@@ -688,7 +661,6 @@ year,iso3,jurisdiction,combined_rate_pct,central_government_rate_pct
 2004,PRT,Portugal,27.5,25
 2004,QAT,Qatar,10,10
 2004,ROU,Romania,25,25
-2004,KNA,Saint Kitts and Nevis,0,0
 2004,LCA,Saint Lucia,30,30
 2004,VCT,Saint Vincent and Grenadines,40,40
 2004,WSM,Samoa,29,29
@@ -708,7 +680,6 @@ year,iso3,jurisdiction,combined_rate_pct,central_government_rate_pct
 2004,SWE,Sweden,28,28
 2004,CHE,Switzerland,24.1,8.5
 2004,THA,Thailand,30,30
-2004,TGO,Togo,0,0
 2004,TTO,Trinidad and Tobago,35,35
 2004,TUN,Tunisia,33,33
 2004,TCA,Turks and Caicos Islands,0,0
@@ -725,7 +696,6 @@ year,iso3,jurisdiction,combined_rate_pct,central_government_rate_pct
 2005,AND,Andorra,0,0
 2005,AGO,Angola,35,35
 2005,AIA,Anguilla,0,0
-2005,ATG,Antigua and Barbuda,0,0
 2005,ARG,Argentina,35,35
 2005,ARM,Armenia,20,20
 2005,ABW,Aruba,35,35
@@ -737,7 +707,6 @@ year,iso3,jurisdiction,combined_rate_pct,central_government_rate_pct
 2005,BRB,Barbados,30,30
 2005,BEL,Belgium,33.99,33
 2005,BLZ,Belize,25,25
-2005,BEN,Benin,0,0
 2005,BMU,Bermuda,0,0
 2005,BIH,Bosnia and Herzegovina,30,30
 2005,BWA,Botswana,25,25
@@ -754,7 +723,6 @@ year,iso3,jurisdiction,combined_rate_pct,central_government_rate_pct
 2005,CHN,China,33,33
 2005,COL,Colombia,38.5,38.5
 2005,COG,Congo,38,38
-2005,COK,Cook Islands,0,0
 2005,CRI,Costa Rica,30,30
 2005,HRV,Croatia,20,20
 2005,CUW,Curaçao,30,30
@@ -780,7 +748,6 @@ year,iso3,jurisdiction,combined_rate_pct,central_government_rate_pct
 2005,GRD,Grenada,30,30
 2005,GTM,Guatemala,31,31
 2005,GGY,Guernsey,20,20
-2005,HTI,Haiti,0,0
 2005,HND,Honduras,30,30
 2005,HKG,Hong Kong,17.5,17.5
 2005,HUN,Hungary,16,16
@@ -833,7 +800,6 @@ year,iso3,jurisdiction,combined_rate_pct,central_government_rate_pct
 2005,PRT,Portugal,27.5,25
 2005,QAT,Qatar,10,10
 2005,ROU,Romania,16,16
-2005,KNA,Saint Kitts and Nevis,0,0
 2005,LCA,Saint Lucia,30,30
 2005,VCT,Saint Vincent and Grenadines,40,40
 2005,WSM,Samoa,29,29
@@ -853,7 +819,6 @@ year,iso3,jurisdiction,combined_rate_pct,central_government_rate_pct
 2005,SWE,Sweden,28,28
 2005,CHE,Switzerland,21.33,8.5
 2005,THA,Thailand,30,30
-2005,TGO,Togo,0,0
 2005,TTO,Trinidad and Tobago,35,35
 2005,TUN,Tunisia,35,35
 2005,TCA,Turks and Caicos Islands,0,0
@@ -870,7 +835,6 @@ year,iso3,jurisdiction,combined_rate_pct,central_government_rate_pct
 2006,AND,Andorra,0,0
 2006,AGO,Angola,35,35
 2006,AIA,Anguilla,0,0
-2006,ATG,Antigua and Barbuda,0,0
 2006,ARG,Argentina,35,35
 2006,ARM,Armenia,20,20
 2006,ABW,Aruba,35,35
@@ -882,7 +846,6 @@ year,iso3,jurisdiction,combined_rate_pct,central_government_rate_pct
 2006,BRB,Barbados,25,25
 2006,BEL,Belgium,35.97,33
 2006,BLZ,Belize,0,0
-2006,BEN,Benin,0,0
 2006,BMU,Bermuda,0,0
 2006,BIH,Bosnia and Herzegovina,30,30
 2006,BWA,Botswana,25,25
@@ -899,7 +862,6 @@ year,iso3,jurisdiction,combined_rate_pct,central_government_rate_pct
 2006,CHN,China,33,33
 2006,COL,Colombia,38.5,38.5
 2006,COG,Congo,38,38
-2006,COK,Cook Islands,0,0
 2006,CRI,Costa Rica,30,30
 2006,HRV,Croatia,20,20
 2006,CUW,Curaçao,30,30
@@ -925,7 +887,6 @@ year,iso3,jurisdiction,combined_rate_pct,central_government_rate_pct
 2006,GRD,Grenada,30,30
 2006,GTM,Guatemala,31,31
 2006,GGY,Guernsey,20,20
-2006,HTI,Haiti,0,0
 2006,HND,Honduras,30,30
 2006,HKG,Hong Kong,17.5,17.5
 2006,HUN,Hungary,17.33,17.33
@@ -978,7 +939,6 @@ year,iso3,jurisdiction,combined_rate_pct,central_government_rate_pct
 2006,PRT,Portugal,27.5,25
 2006,QAT,Qatar,10,10
 2006,ROU,Romania,16,16
-2006,KNA,Saint Kitts and Nevis,0,0
 2006,LCA,Saint Lucia,30,30
 2006,VCT,Saint Vincent and Grenadines,40,40
 2006,WSM,Samoa,29,29
@@ -998,7 +958,6 @@ year,iso3,jurisdiction,combined_rate_pct,central_government_rate_pct
 2006,SWE,Sweden,28,28
 2006,CHE,Switzerland,21.33,8.5
 2006,THA,Thailand,30,30
-2006,TGO,Togo,0,0
 2006,TTO,Trinidad and Tobago,35,35
 2006,TUN,Tunisia,35,35
 2006,TCA,Turks and Caicos Islands,0,0
@@ -1027,7 +986,6 @@ year,iso3,jurisdiction,combined_rate_pct,central_government_rate_pct
 2007,BRB,Barbados,25,25
 2007,BEL,Belgium,33.99,33
 2007,BLZ,Belize,0,0
-2007,BEN,Benin,0,0
 2007,BMU,Bermuda,0,0
 2007,BIH,Bosnia and Herzegovina,30,30
 2007,BWA,Botswana,25,25
@@ -1044,7 +1002,6 @@ year,iso3,jurisdiction,combined_rate_pct,central_government_rate_pct
 2007,CHN,China,33,33
 2007,COL,Colombia,34,34
 2007,COG,Congo,38,38
-2007,COK,Cook Islands,0,0
 2007,CRI,Costa Rica,30,30
 2007,HRV,Croatia,20,20
 2007,CUW,Curaçao,30,30
@@ -1071,7 +1028,6 @@ year,iso3,jurisdiction,combined_rate_pct,central_government_rate_pct
 2007,GRD,Grenada,30,30
 2007,GTM,Guatemala,31,31
 2007,GGY,Guernsey,20,20
-2007,HTI,Haiti,0,0
 2007,HND,Honduras,30,30
 2007,HKG,Hong Kong,17.5,17.5
 2007,HUN,Hungary,20,20
@@ -1101,7 +1057,6 @@ year,iso3,jurisdiction,combined_rate_pct,central_government_rate_pct
 2007,MRT,Mauritania,25,25
 2007,MUS,Mauritius,15,15
 2007,MEX,Mexico,28,28
-2007,MDA,Moldova,0,0
 2007,MCO,Monaco,33.33,33.33
 2007,MNG,Mongolia,25,25
 2007,MNE,Montenegro,9,9
@@ -1124,7 +1079,6 @@ year,iso3,jurisdiction,combined_rate_pct,central_government_rate_pct
 2007,PRT,Portugal,26.5,25
 2007,QAT,Qatar,10,10
 2007,ROU,Romania,16,16
-2007,KNA,Saint Kitts and Nevis,0,0
 2007,LCA,Saint Lucia,30,30
 2007,VCT,Saint Vincent and Grenadines,37.5,37.5
 2007,WSM,Samoa,27,27
@@ -1144,7 +1098,6 @@ year,iso3,jurisdiction,combined_rate_pct,central_government_rate_pct
 2007,SWE,Sweden,28,28
 2007,CHE,Switzerland,21.32,8.5
 2007,THA,Thailand,30,30
-2007,TGO,Togo,0,0
 2007,TTO,Trinidad and Tobago,30,30
 2007,TUN,Tunisia,30,30
 2007,TCA,Turks and Caicos Islands,0,0
@@ -1173,7 +1126,6 @@ year,iso3,jurisdiction,combined_rate_pct,central_government_rate_pct
 2008,BRB,Barbados,25,25
 2008,BEL,Belgium,33.99,33
 2008,BLZ,Belize,0,0
-2008,BEN,Benin,0,0
 2008,BMU,Bermuda,0,0
 2008,BIH,Bosnia and Herzegovina,10,10
 2008,BWA,Botswana,25,25
@@ -1190,7 +1142,6 @@ year,iso3,jurisdiction,combined_rate_pct,central_government_rate_pct
 2008,CHN,China,25,25
 2008,COL,Colombia,33,33
 2008,COG,Congo,38,38
-2008,COK,Cook Islands,0,0
 2008,CRI,Costa Rica,30,30
 2008,HRV,Croatia,20,20
 2008,CUW,Curaçao,30,30
@@ -1217,7 +1168,6 @@ year,iso3,jurisdiction,combined_rate_pct,central_government_rate_pct
 2008,GRD,Grenada,30,30
 2008,GTM,Guatemala,31,31
 2008,GGY,Guernsey,0,0
-2008,HTI,Haiti,0,0
 2008,HND,Honduras,30,30
 2008,HKG,Hong Kong,16.5,16.5
 2008,HUN,Hungary,20,20
@@ -1270,7 +1220,6 @@ year,iso3,jurisdiction,combined_rate_pct,central_government_rate_pct
 2008,PRT,Portugal,26.5,25
 2008,QAT,Qatar,10,10
 2008,ROU,Romania,16,16
-2008,KNA,Saint Kitts and Nevis,0,0
 2008,LCA,Saint Lucia,30,30
 2008,VCT,Saint Vincent and Grenadines,35,35
 2008,WSM,Samoa,27,27
@@ -1290,7 +1239,6 @@ year,iso3,jurisdiction,combined_rate_pct,central_government_rate_pct
 2008,SWE,Sweden,28,28
 2008,CHE,Switzerland,21.17,8.5
 2008,THA,Thailand,30,30
-2008,TGO,Togo,0,0
 2008,TTO,Trinidad and Tobago,30,30
 2008,TUN,Tunisia,30,30
 2008,TCA,Turks and Caicos Islands,0,0
@@ -1319,7 +1267,6 @@ year,iso3,jurisdiction,combined_rate_pct,central_government_rate_pct
 2009,BRB,Barbados,25,25
 2009,BEL,Belgium,33.99,33
 2009,BLZ,Belize,0,0
-2009,BEN,Benin,0,0
 2009,BMU,Bermuda,0,0
 2009,BIH,Bosnia and Herzegovina,10,10
 2009,BWA,Botswana,25,25
@@ -1336,7 +1283,6 @@ year,iso3,jurisdiction,combined_rate_pct,central_government_rate_pct
 2009,CHN,China,25,25
 2009,COL,Colombia,33,33
 2009,COG,Congo,38,38
-2009,COK,Cook Islands,0,0
 2009,CRI,Costa Rica,30,30
 2009,HRV,Croatia,20,20
 2009,CUW,Curaçao,30,30
@@ -1363,7 +1309,6 @@ year,iso3,jurisdiction,combined_rate_pct,central_government_rate_pct
 2009,GRD,Grenada,30,30
 2009,GTM,Guatemala,31,31
 2009,GGY,Guernsey,0,0
-2009,HTI,Haiti,0,0
 2009,HND,Honduras,30,30
 2009,HKG,Hong Kong,16.5,16.5
 2009,HUN,Hungary,20,20
@@ -1416,7 +1361,6 @@ year,iso3,jurisdiction,combined_rate_pct,central_government_rate_pct
 2009,PRT,Portugal,26.5,25
 2009,QAT,Qatar,10,10
 2009,ROU,Romania,16,16
-2009,KNA,Saint Kitts and Nevis,0,0
 2009,LCA,Saint Lucia,30,30
 2009,VCT,Saint Vincent and Grenadines,32.5,32.5
 2009,WSM,Samoa,27,27
@@ -1436,7 +1380,6 @@ year,iso3,jurisdiction,combined_rate_pct,central_government_rate_pct
 2009,SWE,Sweden,26.3,26.3
 2009,CHE,Switzerland,21.17,8.5
 2009,THA,Thailand,30,30
-2009,TGO,Togo,0,0
 2009,TTO,Trinidad and Tobago,30,30
 2009,TUN,Tunisia,30,30
 2009,TCA,Turks and Caicos Islands,0,0
@@ -1465,7 +1408,6 @@ year,iso3,jurisdiction,combined_rate_pct,central_government_rate_pct
 2010,BRB,Barbados,25,25
 2010,BEL,Belgium,33.99,33
 2010,BLZ,Belize,0,0
-2010,BEN,Benin,0,0
 2010,BMU,Bermuda,0,0
 2010,BIH,Bosnia and Herzegovina,10,10
 2010,BWA,Botswana,25,25
@@ -1482,7 +1424,6 @@ year,iso3,jurisdiction,combined_rate_pct,central_government_rate_pct
 2010,CHN,China,25,25
 2010,COL,Colombia,33,33
 2010,COG,Congo,38,38
-2010,COK,Cook Islands,0,0
 2010,CRI,Costa Rica,30,30
 2010,HRV,Croatia,20,20
 2010,CUW,Curaçao,30,30
@@ -1509,7 +1450,6 @@ year,iso3,jurisdiction,combined_rate_pct,central_government_rate_pct
 2010,GRD,Grenada,30,30
 2010,GTM,Guatemala,31,31
 2010,GGY,Guernsey,0,0
-2010,HTI,Haiti,0,0
 2010,HND,Honduras,35,35
 2010,HKG,Hong Kong,16.5,16.5
 2010,HUN,Hungary,19,19
@@ -1582,7 +1522,6 @@ year,iso3,jurisdiction,combined_rate_pct,central_government_rate_pct
 2010,SWE,Sweden,26.3,26.3
 2010,CHE,Switzerland,21.17,8.5
 2010,THA,Thailand,30,30
-2010,TGO,Togo,0,0
 2010,TTO,Trinidad and Tobago,30,30
 2010,TUN,Tunisia,30,30
 2010,TCA,Turks and Caicos Islands,0,0
@@ -1628,7 +1567,6 @@ year,iso3,jurisdiction,combined_rate_pct,central_government_rate_pct
 2011,CHN,China,25,25
 2011,COL,Colombia,33,33
 2011,COG,Congo,36,36
-2011,COK,Cook Islands,0,0
 2011,CRI,Costa Rica,30,30
 2011,HRV,Croatia,20,20
 2011,CUW,Curaçao,30,30
@@ -1728,7 +1666,6 @@ year,iso3,jurisdiction,combined_rate_pct,central_government_rate_pct
 2011,SWE,Sweden,26.3,26.3
 2011,CHE,Switzerland,21.17,8.5
 2011,THA,Thailand,30,30
-2011,TGO,Togo,0,0
 2011,TTO,Trinidad and Tobago,30,30
 2011,TUN,Tunisia,30,30
 2011,TCA,Turks and Caicos Islands,0,0
@@ -1774,7 +1711,6 @@ year,iso3,jurisdiction,combined_rate_pct,central_government_rate_pct
 2012,CHN,China,25,25
 2012,COL,Colombia,33,33
 2012,COG,Congo,35,35
-2012,COK,Cook Islands,0,0
 2012,CRI,Costa Rica,30,30
 2012,HRV,Croatia,20,20
 2012,CUW,Curaçao,27.5,27.5
@@ -1874,7 +1810,6 @@ year,iso3,jurisdiction,combined_rate_pct,central_government_rate_pct
 2012,SWE,Sweden,26.3,26.3
 2012,CHE,Switzerland,21.17,8.5
 2012,THA,Thailand,23,23
-2012,TGO,Togo,0,0
 2012,TTO,Trinidad and Tobago,30,30
 2012,TUN,Tunisia,30,30
 2012,TCA,Turks and Caicos Islands,0,0
@@ -1920,7 +1855,6 @@ year,iso3,jurisdiction,combined_rate_pct,central_government_rate_pct
 2013,CHN,China,25,25
 2013,COL,Colombia,34,34
 2013,COG,Congo,33,33
-2013,COK,Cook Islands,0,0
 2013,CRI,Costa Rica,30,30
 2013,HRV,Croatia,20,20
 2013,CUW,Curaçao,27.5,27.5
@@ -2020,7 +1954,6 @@ year,iso3,jurisdiction,combined_rate_pct,central_government_rate_pct
 2013,SWE,Sweden,22,22
 2013,CHE,Switzerland,21.15,8.5
 2013,THA,Thailand,20,20
-2013,TGO,Togo,0,0
 2013,TTO,Trinidad and Tobago,30,30
 2013,TUN,Tunisia,30,30
 2013,TCA,Turks and Caicos Islands,0,0
@@ -2066,7 +1999,6 @@ year,iso3,jurisdiction,combined_rate_pct,central_government_rate_pct
 2014,CHN,China,25,25
 2014,COL,Colombia,34,34
 2014,COG,Congo,33,33
-2014,COK,Cook Islands,0,0
 2014,CRI,Costa Rica,30,30
 2014,HRV,Croatia,20,20
 2014,CUW,Curaçao,27.5,27.5
@@ -2166,7 +2098,6 @@ year,iso3,jurisdiction,combined_rate_pct,central_government_rate_pct
 2014,SWE,Sweden,22,22
 2014,CHE,Switzerland,21.15,8.5
 2014,THA,Thailand,20,20
-2014,TGO,Togo,0,0
 2014,TTO,Trinidad and Tobago,25,25
 2014,TUN,Tunisia,25,25
 2014,TCA,Turks and Caicos Islands,0,0
@@ -2212,7 +2143,6 @@ year,iso3,jurisdiction,combined_rate_pct,central_government_rate_pct
 2015,CHN,China,25,25
 2015,COL,Colombia,39,39
 2015,COG,Congo,30,30
-2015,COK,Cook Islands,0,0
 2015,CRI,Costa Rica,30,30
 2015,HRV,Croatia,20,20
 2015,CUW,Curaçao,25,25
@@ -2358,7 +2288,6 @@ year,iso3,jurisdiction,combined_rate_pct,central_government_rate_pct
 2016,CHN,China,25,25
 2016,COL,Colombia,40,40
 2016,COG,Congo,30,30
-2016,COK,Cook Islands,0,0
 2016,CRI,Costa Rica,30,30
 2016,HRV,Croatia,20,20
 2016,CUW,Curaçao,22,22
@@ -2504,7 +2433,6 @@ year,iso3,jurisdiction,combined_rate_pct,central_government_rate_pct
 2017,CHN,China,25,25
 2017,COL,Colombia,40,40
 2017,COG,Congo,30,30
-2017,COK,Cook Islands,0,0
 2017,CRI,Costa Rica,30,30
 2017,HRV,Croatia,18,18
 2017,CUW,Curaçao,22,22
@@ -2650,7 +2578,6 @@ year,iso3,jurisdiction,combined_rate_pct,central_government_rate_pct
 2018,CHN,China,25,25
 2018,COL,Colombia,37,37
 2018,COG,Congo,30,30
-2018,COK,Cook Islands,0,0
 2018,CRI,Costa Rica,30,30
 2018,HRV,Croatia,18,18
 2018,CUW,Curaçao,22,22
@@ -3920,6 +3847,7 @@ year,iso3,jurisdiction,combined_rate_pct,central_government_rate_pct
 2026,TTO,Trinidad and Tobago,30,30
 2026,TUN,Tunisia,20,20
 2026,TCA,Turks and Caicos Islands,0,0
+2026,TUR,Türkiye,,25
 2026,UKR,Ukraine,18,18
 2026,ARE,United Arab Emirates,9,9
 2026,GBR,United Kingdom,25,25
