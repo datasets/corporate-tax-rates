@@ -35,9 +35,11 @@ for r in csv.DictReader(io.StringIO(p.stdout)):
 # Maldives until 2011, the UAE until 2023, and Moldova taxed retained profits at 0% in 2008-2011.
 SUSPECT_ZEROS = {"BEN": (2000, 2010), "TGO": (2000, 2014), "KNA": (2000, 2009), "COK": (2000, 2018),
                  "HTI": (2003, 2010), "MRT": (2000, 2003), "ATG": (2002, 2006), "MDA": (2007, 2007)}
+blanked = set()
 for (y, c), v in rates.items():
     lo, hi = SUSPECT_ZEROS.get(c, (0, -1))
     if lo <= y <= hi:
+        blanked.add((y, c))
         for k in ("combined", "central"):
             if v.get(k) == 0:
                 del v[k]
@@ -51,7 +53,7 @@ with open("data/rates.csv", "w", encoding="utf-8", newline="") as f:
     w.writerow(["year", "iso3", "jurisdiction", "combined_rate_pct", "central_government_rate_pct"])
     for (y, c) in sorted(rates, key=lambda k: (k[0], names[k[1]])):
         v = rates[(y, c)]
-        if "combined" in v or "central" in v:
+        if v or (y, c) in blanked:
             w.writerow([y, c, names[c], fmt(v.get("combined")), fmt(v.get("central"))])
 
 # Averages use a fixed panel: jurisdictions with a combined rate in every year from 2000 to 2025.
