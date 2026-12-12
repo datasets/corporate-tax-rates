@@ -1,0 +1,205 @@
+{
+  "name": "corporate-tax-rates",
+  "title": "Corporate Tax Rates by Country",
+  "description": "Headline corporate income tax rates in about 145 countries and territories every year since 2000, from OECD Corporate Tax Statistics. The average fell from 30% in 2000 to 21%; 11 places, mostly island financial centres, charge nothing.",
+  "status": "monitored",
+  "version": "2026.12.0",
+  "keywords": [
+    "corporate tax rates by country",
+    "corporate income tax rate",
+    "statutory corporate tax rate",
+    "tax havens zero corporate tax",
+    "race to the bottom corporate tax",
+    "global minimum tax",
+    "OECD Corporate Tax Statistics",
+    "corporation tax history",
+    "combined corporate tax rate",
+    "tax competition"
+  ],
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0: our licence choice for this package, not an OECD designation. OECD's Terms & Conditions (section 3, Data) allow any use, including commercial, with credit to the OECD; credit OECD Corporate Tax Statistics.",
+      "path": "https://www.oecd.org/en/about/terms-conditions.html"
+    }
+  ],
+  "sources": [
+    {
+      "title": "OECD, Corporate Tax Statistics: Corporate income tax (CIT) - statutory and targeted small business rates (OECD.CTP.TPS, DSD_TAX_CIT@DF_CIT 2.0), SDMX API",
+      "path": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_TAX_CIT@DF_CIT,2.0/all?dimensionAtObservation=AllDimensions"
+    },
+    {
+      "title": "OECD, Corporate Tax Statistics database",
+      "path": "https://www.oecd.org/en/data/datasets/corporate-tax-statistics-database.html"
+    }
+  ],
+  "upkeep": {
+    "mode": "living",
+    "refresh": "annual",
+    "workflow": ".github/workflows/update.yml",
+    "gate": {
+      "resources": {
+        "rates": {
+          "key": [
+            "year",
+            "iso3"
+          ],
+          "dateField": "year"
+        },
+        "summary": {
+          "key": "year",
+          "dateField": "year"
+        }
+      }
+    }
+  },
+  "resources": [
+    {
+      "name": "summary",
+      "path": "data/summary.csv",
+      "title": "Average corporate tax rate by year (consistent panel of 134 jurisdictions)",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "year"
+        ],
+        "fields": [
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Tax year."
+          },
+          {
+            "name": "jurisdictions",
+            "type": "integer",
+            "description": "Jurisdictions averaged: the same 134 every year (see the README)."
+          },
+          {
+            "name": "mean_rate_pct",
+            "type": "number",
+            "description": "Simple average of the combined statutory rates, percent (not weighted by economy size)."
+          },
+          {
+            "name": "median_rate_pct",
+            "type": "number",
+            "description": "Median combined statutory rate, percent."
+          },
+          {
+            "name": "zero_rate_jurisdictions",
+            "type": "integer",
+            "description": "Jurisdictions in the panel with a 0% headline rate."
+          },
+          {
+            "name": "below_15_pct_jurisdictions",
+            "type": "integer",
+            "description": "Jurisdictions in the panel with a headline rate below 15%, the global minimum rate agreed in 2021 for large multinationals."
+          }
+        ]
+      }
+    },
+    {
+      "name": "rates",
+      "path": "data/rates.csv",
+      "title": "Headline corporate tax rate by jurisdiction and year",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "year",
+          "iso3"
+        ],
+        "fields": [
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Tax year. The latest year holds rates already legislated for it."
+          },
+          {
+            "name": "iso3",
+            "type": "string",
+            "description": "ISO 3166-1 alpha-3 code."
+          },
+          {
+            "name": "jurisdiction",
+            "type": "string",
+            "description": "Country or territory."
+          },
+          {
+            "name": "combined_rate_pct",
+            "type": "number",
+            "description": "Combined statutory corporate income tax rate: central and sub-central government, standard rate, percent (OECD measure CIT_C). Some early-year zeros mean the rate was not collected; see the README."
+          },
+          {
+            "name": "central_government_rate_pct",
+            "type": "number",
+            "description": "Central government rate only, percent (OECD measure CIT). Blank where OECD gives none."
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "average-rate",
+      "title": "The average corporate tax rate fell from 30% in 2000 to 21%",
+      "description": "Simple average of headline corporate income tax rates (central and local combined) across the same 134 countries and territories each year, percent. Most of the fall came before 2010.",
+      "resourceName": "summary",
+      "specType": "plot",
+      "spec": {
+        "height": 380,
+        "marginLeft": 56,
+        "x": {
+          "label": null,
+          "tickFormat": "d"
+        },
+        "y": {
+          "grid": true,
+          "label": "Average corporate tax rate (%)",
+          "domain": [
+            0,
+            32
+          ]
+        },
+        "marks": [
+          {
+            "type": "line",
+            "x": "year",
+            "y": "mean_rate_pct",
+            "stroke": "#111827"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2000,
+                "v": 29.5,
+                "label": "2000: 29.5%"
+              }
+            ],
+            "x": "year",
+            "y": "v",
+            "text": "label",
+            "dy": -12,
+            "textAnchor": "start"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2025,
+                "v": 21.3,
+                "label": "2025: 21.3%"
+              }
+            ],
+            "x": "year",
+            "y": "v",
+            "text": "label",
+            "dy": -12,
+            "textAnchor": "end"
+          }
+        ]
+      }
+    }
+  ]
+}
