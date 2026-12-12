@@ -185,7 +185,8 @@
             "y": "v",
             "text": "label",
             "dy": -12,
-            "textAnchor": "start"
+            "textAnchor": "start",
+            "dx": 8
           },
           {
             "type": "text",
